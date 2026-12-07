@@ -2,6 +2,8 @@
 
 Client modpack for the **This means WAR** Manhunt server (Minecraft **1.20.1**, Forge **47.4.29**).
 
+Discord (matches are organised here): <https://discord.gg/67ThH6hARx>
+
 Replays of past matches: <https://stease-this-means-war.web.app>
 
 ## Download
