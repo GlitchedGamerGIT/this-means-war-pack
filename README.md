@@ -2,6 +2,8 @@
 
 Client modpack for the **This means WAR** Manhunt server (Minecraft **1.20.1**, Forge **47.4.29**).
 
+Server address: **war.stease.xyz:25555**
+
 Discord (matches are organised here): <https://discord.gg/67ThH6hARx>
 
 Replays of past matches: <https://stease-this-means-war.web.app>
@@ -19,7 +21,7 @@ Get the newest files from the [latest release](../../releases/latest):
 2. Download `ThisMeansWAR.mrpack`.
 3. In the app, click **+** (Create instance) → **Import from file** and pick the file, or drag the file onto the app.
 4. Give the instance at least **6 GB** of memory (instance settings → Java and memory).
-5. Launch it, open **Multiplayer** and add the server.
+5. Launch it, open **Multiplayer** and add the server: `war.stease.xyz:25555`.
 
 ## Option B: any launcher (zip)
 
@@ -27,7 +29,7 @@ Get the newest files from the [latest release](../../releases/latest):
 2. Download `ThisMeansWAR.zip` and unpack it into the instance folder, so `mods`, `config` and `tacz`
    sit directly inside it (next to `saves`, `options.txt`…). Replace files if asked.
 3. Give the instance at least **6 GB** of memory.
-4. Launch it and add the server.
+4. Launch it and add the server: `war.stease.xyz:25555`.
 
 ## Updating
 
